@@ -1,3 +1,12 @@
-baseURL = 'https://example.org/'
-locale = 'en-us'
-title = 'My New Hugo Project'
+baseURL = "https://dtrm.daemon.asia"
+locale = "ja-jp"
+title = "DETERMINATION's Site"
+theme = "papermod"
+
+defaultContentLanguage = "jp"
+capitalizeListTitles = false
+
+[params]
+disableSpecial1stPost = true
+[params.assets]
+favicon = "/favicon.png"
