@@ -26,7 +26,7 @@ git submodule update --init --recursive
 ### Create post
 
 ```bash
-hugo new content content/posts/POST_NAME.md
+hugo new content content/posts/POST_NAME/index.md
 ```
 
 ### Preview
