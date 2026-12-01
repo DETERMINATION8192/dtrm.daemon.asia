@@ -10,3 +10,7 @@ capitalizeListTitles = false
 disableSpecial1stPost = true
 [params.assets]
 favicon = "/favicon.png"
+disableHLJS = true
+
+[markup.highlight]
+noClasses = false
