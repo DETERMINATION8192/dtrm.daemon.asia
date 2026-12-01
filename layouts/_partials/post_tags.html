@@ -1,0 +1,10 @@
+{{- $taxonomy := .Language.Params.Taxonomies.tag | default "tags" -}}
+
+{{- with .GetTerms $taxonomy -}}
+<span class="post-meta-tags">
+    {{- range $index, $tag := . -}}
+    {{- if $index }} {{ end -}}
+    <a href="{{ $tag.RelPermalink }}">#{{ $tag.LinkTitle }}</a>
+    {{- end -}}
+</span>
+{{- end -}}
