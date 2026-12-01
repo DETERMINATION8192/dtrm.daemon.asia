@@ -17,6 +17,7 @@ git clone --recurse-submodules https://forgejo.dtrm.daemon.asia/DETERMINATION/dt
 or
 ```bash
 git clone https://forgejo.dtrm.daemon.asia/DETERMINATION/dtrm.daemon.asia.git
+cd dtrm.daemon.asia
 git submodule update --init --recursive
 ```
 
@@ -38,4 +39,6 @@ hugo server -D
 
 ```bash
 hugo build
+# or
+hugo build -d DIST_DIR
 ```
