@@ -8,6 +8,7 @@ capitalizeListTitles = false
 
 [params]
 disableSpecial1stPost = true
+ShowCodeCopyButtons = true
 [params.assets]
 favicon = "/favicon.png"
 disableHLJS = true
