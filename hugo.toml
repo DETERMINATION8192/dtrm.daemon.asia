@@ -15,3 +15,6 @@ disableHLJS = true
 
 [markup.highlight]
 noClasses = false
+
+[frontmatter]
+date = ["publishDate", "data"]
