@@ -8,6 +8,8 @@ tags = ["Hugo"]
 +++
 この記事は[UEC26アドベントカレンダー その2 Advent Calendar 2026](https://adventar.org/calendars/12755) 10日目の記事です。
 
+9日目の記事はipepeさんの「[TCG大会参加のススメ](https://note.com/ipepe1san/n/na1ef99e2eab3)」でした。他の三人(二人)の記事は12/10 00:20の時点でまだ投稿されていませんでした。
+
 ## はじめに
 
 UEC26 Advent Calendarなるものが生えたそうなので登録したが、特に記事の内容は考えていなかった。
@@ -213,6 +215,20 @@ hugo build
 <https://forgejo.dtrm.daemon.asia/DETERMINATION/dtrm.daemon.asia>
 
 <https://github.com/DETERMINATION8192/dtrm.daemon.asia>
+
+## 今日の他のUEC26アドベントカレンダー
+
+しー: 「[ダーツを始めてみよう](https://note.com/c_chaaan/n/n35ed64888aec)」
+
+ssha: 「\[MCJE] posteffectの"正しい"使い方(12/10 00:20現在未投稿)」
+
+## 明日のUEC26アドベントカレンダー
+
+りみっと: 「未定」
+
+さひ: 「絶起の治し方」
+
+佐藤: 「誰だ〜ドタキャンしたやつはよぉ……。ちっ…。仕方ねぇな。埋めてやるぜ。UTAUについて書こうと思います。」
 
 [^1]: Wikipedia - [静的サイトジェネレータ](https://ja.wikipedia.org/wiki/%E9%9D%99%E7%9A%84%E3%82%B5%E3%82%A4%E3%83%88%E3%82%B8%E3%82%A7%E3%83%8D%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC)
 
