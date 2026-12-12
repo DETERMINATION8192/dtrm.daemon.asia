@@ -1,8 +1,8 @@
-# dtrm.daemon.asia
+# determination.site
 
 DETERMINATIONの個人サイト
 
-[https://dtrm.daemon.asia](https://dtrm.daemon.asia)
+<https://determination.site>
 
 ## Requirements
 
@@ -12,12 +12,12 @@ DETERMINATIONの個人サイト
 ## Installation
 
 ```bash
-git clone --recurse-submodules https://forgejo.dtrm.daemon.asia/DETERMINATION/dtrm.daemon.asia.git
+git clone --recurse-submodules https://forgejo.determination.site/DETERMINATION/determination.site.git
 ```
 or
 ```bash
-git clone https://forgejo.dtrm.daemon.asia/DETERMINATION/dtrm.daemon.asia.git
-cd dtrm.daemon.asia
+git clone https://forgejo.determination.site/DETERMINATION/determination.site.git
+cd determination.site
 git submodule update --init --recursive
 ```
 
